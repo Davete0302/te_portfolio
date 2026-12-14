@@ -1109,3 +1109,75 @@ body { font-size: 16px; }
 }
 
 .hero-subtitle { color: var(--accent); font-size: clamp(16px, 1.8vw, 21px); line-height: 1.6; max-width: 780px; margin-bottom: 20px; font-weight: 600; }
+
+
+/* Recruiter-focused facts, diagrams and resume selection. */
+.quick-facts { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.fact-number { font-size: 21px; }
+.architecture-map { padding: 24px; margin: 28px 0; border: 1px solid var(--border); border-radius: 12px; background: #0b1418; }
+.architecture-map figcaption { font-size: 17px; font-weight: 800; margin-bottom: 22px; }
+.architecture-map figcaption span { display: block; font-size: 13px; color: var(--muted); font-weight: 400; margin-top: 5px; }
+.architecture-lanes { display: grid; gap: 22px; }
+.architecture-lane + .architecture-lane { border-top: 1px solid var(--border); padding-top: 20px; }
+.architecture-lane h4 { font-size: 14px; color: var(--accent); margin-bottom: 12px; }
+.flow-chain { display: flex; align-items: center; gap: 12px; }
+.flow-node { flex: 1; min-width: 0; padding: 16px; border: 1px solid #426957; background: #14251f; border-radius: 8px; font-weight: 700; font-size: 14px; }
+.flow-node span { display: block; color: var(--muted); font-size: 13px; font-weight: 400; margin-top: 5px; }
+.flow-arrow { color: var(--accent); flex-shrink: 0; font-size: 13px; }
+.architecture-map p { font-size: 14px; margin-top: 14px; }
+.architecture-map > .project-link { margin-top: 18px; }
+.secondary-skills { margin-top: 24px; border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+.secondary-skills summary { cursor: pointer; font-weight: 700; color: var(--muted); }
+.secondary-skills .skill-tags { margin-top: 20px; }
+.resume-options { display: flex; gap: 12px; flex-wrap: wrap; }
+.resume-section > .container > p { margin-top: 16px; font-size: 14px; }
+@media (max-width: 900px) { .quick-facts { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 700px) {
+ .flow-chain { flex-direction: column; align-items: stretch; }
+ .flow-arrow { transform: rotate(90deg); align-self: center; padding: 3px; }
+ .architecture-map { padding: 18px; }
+}
+@media (max-width: 580px) { .quick-facts { grid-template-columns: 1fr; } }
+/* Compact recruiter view: native disclosures retain all engineering evidence. */
+.quick-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.section { padding: 58px 0; }
+.hero { padding: 58px 0; }
+.section-heading { margin-bottom: 24px; }
+.featured-projects-grid .project-card:first-child { padding: 28px; }
+.featured-projects-grid .project-card:first-child h3 { font-size: 27px; }
+.project-details { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 14px; width: 100%; }
+summary { cursor: pointer; }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.project-details > summary { color: var(--accent); font-size: 14px; font-weight: 700; padding: 8px 0; }
+.featured-projects-grid > .project-card:has(> .project-details[open]) { grid-column: 1 / -1; }
+.project-detail-content { padding-top: 20px; }
+.project-detail-content .case-study { padding: 24px; }
+.project-detail-content .case-study-header h3 { font-size: 25px; }
+.project-reference { border-top: 1px solid var(--border); margin-top: 22px; padding-top: 18px; }
+.project-reference h4 { font-size: 14px; margin-bottom: 10px; }
+.project-reference p { font-size: 14px; }
+.project-reference .project-tech { margin-top: 12px; }
+.experience-details { margin-top: 10px; }
+.experience-details > summary { color: var(--muted); font-size: 13px; padding: 5px 0; }
+.experience-details > ul { margin-top: 12px; }
+.timeline-item { padding-bottom: 28px; }
+.compact-section { padding: 28px 0; }
+.project-archive > summary, .resume-picker > summary { font-size: 20px; font-weight: 700; padding: 12px 0; }
+.project-archive > summary span, .resume-picker > summary span { display: block; font-size: 14px; color: var(--muted); font-weight: 400; margin-top: 4px; }
+.project-archive > .projects-grid { margin-top: 24px; }
+.project-archive .project-card { padding: 20px; }
+.project-archive .project-card h3 { font-size: 18px; }
+.project-archive .project-card p { font-size: 14px; }
+.resume-picker .resume-options { padding-top: 16px; }
+#education { padding: 28px 0; }
+#education .section-heading { display: none; }
+.education-card { padding: 20px; }
+.featured-projects-more { font-size: 13px; }
+@media (max-width: 700px) {
+ .featured-projects-grid > .project-card:has(> .project-details[open]) { grid-column: auto; }
+ .project-detail-content .case-study { padding: 16px; }
+ .project-details .case-study-meta, .project-details .case-study-grid { grid-template-columns: 1fr; }
+ .quick-facts { grid-template-columns: 1fr; }
+ .section { padding: 42px 0; }
+ .compact-section { padding: 22px 0; }
+}
